@@ -1,0 +1,11 @@
+# Multi-Agent Project Manager — JK Data Lab
+
+# Web UI
+streamlit>=1.35.0
+
+# Data
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Visualization
+plotly>=5.20.0
